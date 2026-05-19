@@ -1,0 +1,34 @@
+# Data files — keep raw data local, not in git
+data/raw/
+data/delta_lake/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+
+# Conda
+.conda/
+
+# Model artifacts
+src/ml/models/
+*.pkl
+*.joblib
+mlruns/
+
+# Airflow
+logs/
+airflow.db
+airflow.cfg
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Environment secrets
+.env
+
+# Windows
+Thumbs.db
+desktop.ini
